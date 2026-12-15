@@ -1,0 +1,1 @@
+import{j as t}from"./index-DiJ9L5Cb.js";const e=e=>t.get("finance/settle/listOrders",e),s=e=>t.get("finance/settle/listStoreSettleStats",e),a=e=>t.get("finance/settle/listSupplierSettleStats",e),l=e=>t.get("finance/settle/getBizSettleStatsData",e);export{a,e as b,l as g,s as l};

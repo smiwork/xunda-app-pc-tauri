@@ -1,0 +1,1 @@
+import"./index-DiJ9L5Cb.js";import{u as s,a as t}from"./useCates-uMd7hHbf.js";import"./useGoods-DuCcgCqf.js";import{a}from"./vue-Bo3bxJhT.js";function o(o){const e=a(!1),{tagList:r,loadTags:i}=s({type:"store"}),{cateList:d,loadCates:p}=t({type:"store"});return{loading:e,cateList:d,loadCates:p,tagList:r,loadTags:i,clear:()=>{}}}export{o as u};

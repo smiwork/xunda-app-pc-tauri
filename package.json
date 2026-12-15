@@ -1,6 +1,6 @@
 {
   "name": "xunda-app-pc-ts",
-  "version": "2.0.49",
+  "version": "2.1.0",
   "private": false,
   "description": "快销客PC端",
   "author": "chenbaolong",
@@ -11,7 +11,7 @@
     "tauri:dev": "tauri dev",
     "tauri:prod": "tauri build",
     "tauri:build-icon": "tauri icon app-icon.png",
-    "gitpush": "git add . && git commit -m 'update v2.0.48' && git push",
+    "gitpush": "git add . && git commit -m 'update v2.1.0' && git push",
     "gitRemoveTag": "git push origin --delete v2.0.48",
     "gitTag": "git tag v2.0.48 && git push origin v2.0.48 && git push origin --tags",
     "build-macos": "tauri build --bundles app --target universal-apple-darwin",

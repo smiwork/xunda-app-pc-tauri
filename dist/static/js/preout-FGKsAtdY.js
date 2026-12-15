@@ -1,0 +1,1 @@
+import{j as e}from"./index-DiJ9L5Cb.js";const s=s=>e.get("sales/preout/listOrders",s),r=s=>e.post("sales/preout/createOrders",s),t=(s,r={})=>e.get("sales/preout/getOrders",{ordersId:s,...r}),o=s=>e.post("sales/preout/deleteOrders",{ordersId:s});export{r as c,o as d,t as g,s as l};
